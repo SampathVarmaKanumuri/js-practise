@@ -1,0 +1,19 @@
+body {
+    font-family: Calibri;
+    background-color: beige;
+    text-align: centre;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    margin-top: 80px;
+}
+
+.box {
+    background-color: whitesmoke;
+    width: 250px;
+    padding: 20px;
+}
